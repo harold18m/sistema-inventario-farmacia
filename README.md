@@ -26,9 +26,13 @@ Este programa permite gestionar el inventario de una farmacia pequeña, registra
 
 2. **Crear un entorno virtual** (recomendado):
    - Abre el Símbolo del sistema (CMD) o PowerShell
-   - Navega hasta la carpeta donde descargaste el proyecto:
+   - Descarga el proyecto:
      ```
-     cd ruta\a\la\carpeta\proyecto-lucy
+     git clone https://github.com/harold18m/sistema-inventario-farmacia.git
+     ```
+   - Navega hasta la carpeta del proyecto:
+     ```
+     cd sistema-inventario-farmacia
      ```
    - Crea un entorno virtual:
      ```
